@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "recommended": "gemma-4-e2b-it",
+  "models": [
+    {
+      "id": "gemma-4-e2b-it",
+      "revision": "main",
+      "engine": "gemma.litertlm",
+      "displayName": "Gemma 4 E2B",
+      "licenseUrl": "https://ai.google.dev/gemma/terms",
+      "notes": {
+        "en": "Improved on-device model for verse guidance.",
+        "ko": "말씀 안내를 위한 향상된 온디바이스 모델입니다."
+      },
+      "files": [
+        {
+          "name": "gemma-4-E2B-it.litertlm",
+          "kind": "model",
+          "hf": {
+            "repo": "litert-community/gemma-4-E2B-it-litert-lm",
+            "file": "gemma-4-E2B-it.litertlm"
+          }
+        }
+      ]
+    }
+  ]
+}
